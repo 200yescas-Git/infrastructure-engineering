@@ -1,6 +1,6 @@
 # Lab 02 - GNS3 VM Installation
 
-## 📌 Objective
+## Objective
 
 Implementar GNS3 VM mediante VMware Workstation,
 estableciendo un entorno virtualizado para la
@@ -27,7 +27,7 @@ de laboratorios prácticos de Cisco CCNA 200-301.
 
 ---
 
-## 🖥️ Environment
+## Environment
 
 ### Software Environment
 
@@ -191,7 +191,7 @@ Virtual Network Appliances
 
 ---
 
-## 💻 Commands Used
+## Commands Used
 
 ### Windows Host Commands
 
@@ -222,7 +222,7 @@ Virtual Network Appliances
 
 ---
 
-## 📝 Syntax
+## Syntax
 
 ### Host System Information
 
@@ -340,7 +340,7 @@ ss -lnt
 
 ---
 
-## ⚙️ Main Options
+## Main Options
 
 ### VMware Virtual Hardware
 
@@ -385,7 +385,7 @@ ss -lnt
 
 ---
 
-## 🔬 Examples
+## Examples
 
 ### Example 01 - Download GNS3 VM
 
@@ -853,7 +853,7 @@ su impacto.
 
 ---
 
-## 🧾 Conclusion
+## Conclusion
 
 La implementación de GNS3 VM mediante VMware
 Workstation proporciona una infraestructura
