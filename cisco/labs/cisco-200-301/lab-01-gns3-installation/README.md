@@ -555,8 +555,9 @@ de un laboratorio aislado.
 
 ### La ruta de los screentshots se encuentra en el siguiente apartado:
 
-
+```
 cisco/assets/cisco-200-301
+```
 
 ---
 
