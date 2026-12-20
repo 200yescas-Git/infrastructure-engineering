@@ -553,77 +553,10 @@ de un laboratorio aislado.
 
 ## Evidence
 
-### 01 - GNS3 GUI Download
+### La ruta de los screentshots se encuentra en el siguiente apartado:
 
-![GNS3 GUI Download](../../../assets/ccna-200-301/lab-01-gns3-installation/01-gns3-gui-download.png)
 
-### 02 - GNS3 VM Download
-
-![GNS3 VM Download](../../../assets/ccna-200-301/lab-01-gns3-installation/02-gns3-vm-download.png)
-
-### 03 - Downloaded Files
-
-![Downloaded Files](../../../assets/ccna-200-301/lab-01-gns3-installation/03-gns3-downloaded-files.png)
-
-### 04 - GNS3 Installer
-
-![GNS3 Installer](../../../assets/ccna-200-301/lab-01-gns3-installation/04-gns3-installer-launch.png)
-
-### 05 - Component Selection
-
-![Component Selection](../../../assets/ccna-200-301/lab-01-gns3-installation/05-gns3-component-selection.png)
-
-### 06 - Installation Process
-
-![Installation Process](../../../assets/ccna-200-301/lab-01-gns3-installation/06-gns3-installation-process.png)
-
-### 07 - Installation Completed
-
-![Installation Completed](../../../assets/ccna-200-301/lab-01-gns3-installation/07-gns3-installation-completed.png)
-
-### 08 - GNS3 VM Extraction
-
-![GNS3 VM Extraction](../../../assets/ccna-200-301/lab-01-gns3-installation/08-gns3-vm-extraction.png)
-
-### 09 - OVA Import
-
-![OVA Import](../../../assets/ccna-200-301/lab-01-gns3-installation/09-vmware-ova-import.png)
-
-### 10 - Virtual Machine Imported
-
-![Virtual Machine Imported](../../../assets/ccna-200-301/lab-01-gns3-installation/10-vmware-vm-imported.png)
-
-### 11 - Virtual Hardware Configuration
-
-![Virtual Hardware Configuration](../../../assets/ccna-200-301/lab-01-gns3-installation/11-vmware-hardware-configuration.png)
-
-### 12 - Nested Virtualization
-
-![Nested Virtualization](../../../assets/ccna-200-301/lab-01-gns3-installation/12-vmware-nested-virtualization.png)
-
-### 13 - Network Adapter Configuration
-
-![Network Adapter Configuration](../../../assets/ccna-200-301/lab-01-gns3-installation/13-vmware-network-adapters.png)
-
-### 14 - GNS3 VM Preferences
-
-![GNS3 VM Preferences](../../../assets/ccna-200-301/lab-01-gns3-installation/14-gns3-vm-preferences.png)
-
-### 15 - GNS3 VM Running
-
-![GNS3 VM Running](../../../assets/ccna-200-301/lab-01-gns3-installation/15-gns3-vm-running.png)
-
-### 16 - Server Connectivity
-
-![Server Connectivity](../../../assets/ccna-200-301/lab-01-gns3-installation/16-gns3-server-connectivity.png)
-
-### 17 - Test Network Topology
-
-![Test Network Topology](../../../assets/ccna-200-301/lab-01-gns3-installation/17-gns3-test-topology.png)
-
-### 18 - Connectivity Test
-
-![Connectivity Test](../../../assets/ccna-200-301/lab-01-gns3-installation/18-vpcs-connectivity-test.png)
+cisco/assets/cisco-200-301
 
 ---
 
