@@ -393,8 +393,6 @@ anidada deberán validarse de manera independiente.
 Mensaje de error generado por VMware Workstation
 durante el intento de arranque de GNS3 VM.
 
-![AMD-V Disabled Error](../../../assets/troubleshooting/cisco-200-301/incident-01-amdv-disabled/01-vmware-amdv-disabled-error.png)
-
 ### 02 - SVM Mode Enabled
 
 Configuración de virtualización habilitada
@@ -406,8 +404,6 @@ Evidence pending.
 
 Arranque exitoso de GNS3 VM después de aplicar
 la corrección correspondiente.
-
-![GNS3 VM Startup Success](../../../assets/troubleshooting/cisco-200-301/incident-01-amdv-disabled/03-gns3-vm-startup-success.png)
 
 ---
 
